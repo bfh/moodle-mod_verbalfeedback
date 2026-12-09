@@ -1,0 +1,16 @@
+name: mod_verbalfeedback
+summary: Verbal feedback allows structured feedback of student's presentations by one or several persons.
+description: |
+  Verbal feedback allows lecturers (yes, multiple ones simultaneously, if you wish) to systematically assess a verbal presentation.
+  A vast, configurable criterion catalogue (multiple templates possible) is presented. Weights can be moved and points left away by giving 0% weight.
+  Additionally, text blocks for feedback are selectively input in feedback fields which later on can be edited.
+  Feedback by multiple lecturers will be accumulated, the values taking the mean. Lecturers also benefit from private comment fields which the students won't see.
+  The results are provided for students in an attractive overview and synched to the gradebook.
+
+labels:
+  - fully-free
+category: activity
+links:
+  docs: https://github.com/bfh/moodle-mod_verbalfeedback
+  issues: https://github.com/bfh/moodle-mod_verbalfeedback/issues
+
